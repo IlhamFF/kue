@@ -12,7 +12,7 @@ export default function FinancePage() {
     if (loading) return <div className="flex justify-center h-64 items-center text-zinc-500 text-sm">Loading...</div>;
 
     // Per-product performance — only from paid & shipped orders
-    const completedOrders = orders.filter(
+    const completedOrders: any[] = orders.filter(
         (o: any) => o.paymentStatus === 'shipped' || o.paymentStatus === 'paid'
     );
 
